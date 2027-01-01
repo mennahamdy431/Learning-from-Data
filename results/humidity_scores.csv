@@ -1,0 +1,4 @@
+model,typical_error_points,mse,r2
+Always guess the average,16.0057,0.0358,-0.0124
+Our ADALINE,10.1469,0.0162,0.5428
+scikit-learn linear regression,10.0685,0.016,0.5487

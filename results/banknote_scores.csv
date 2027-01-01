@@ -1,0 +1,5 @@
+model,accuracy,forged_missed,genuine_flagged,support_vectors
+Very soft margin (C = 0.01),0.9881,3,13,457
+Soft margin (C = 1),0.9926,1,9,52
+Almost hard margin (C = 100),0.9955,2,4,19
+"Curved boundary (RBF, C = 1)",0.9985,0,2,85
